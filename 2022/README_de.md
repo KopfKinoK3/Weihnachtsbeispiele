@@ -33,5 +33,5 @@ Ausser der Animation die beim Antippen des [START] Buttons beginnt, gibt es hier
 ## Credits
 
 - Idee: Gerhard Schröder (viSales GmbH, ehemals K3)
-- 3D Modelling: Jesse Dickmann (viSales GmbH, ehemals K3)
+- 3D Modelling: Niklas Simoneit (viSales GmbH, ehemals K3)
 - Umsetzung: Thomas Kumlehn (viSales GmbH, ehemals K3)
