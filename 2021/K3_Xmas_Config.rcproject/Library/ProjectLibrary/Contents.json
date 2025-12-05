@@ -1,0 +1,32 @@
+[
+  {
+    "libraryIdentifier" : "6d010be3cfce35ef51b4699904804451",
+    "format" : "model",
+    "displayName" : "OptionArea50x6cm.usdz"
+  },
+  {
+    "libraryIdentifier" : "a7075d839acb6b7272b190e0683f9ea5",
+    "format" : "model",
+    "displayName" : "PickerArea50x12cm.usdz"
+  },
+  {
+    "libraryIdentifier" : "df24f72ecfd397ddbc929da31615bc2d",
+    "format" : "model",
+    "displayName" : "AbstractCandles.usdz"
+  },
+  {
+    "libraryIdentifier" : "3f4e53fcdbec3c189540e310e86282c3",
+    "format" : "model",
+    "displayName" : "AbstractTreeOnly.usdz"
+  },
+  {
+    "libraryIdentifier" : "7226157a7a7dd747caf47ea6e7551dff",
+    "format" : "image",
+    "displayName" : "K3_Xmas_Marker_small.png"
+  },
+  {
+    "libraryIdentifier" : "d9a16ffd2ee6f4cb5fb7595b4c4b7073",
+    "format" : "model",
+    "displayName" : "lowpoly_rabbit.usdz"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "libraryIdentifier" : "6f32dc62a4d9779e75f4aed383cc9e3b",
+    "format" : "model",
+    "displayName" : "Base_Insel.usdz"
+  },
+  {
+    "libraryIdentifier" : "7b0035561dec3f6887d7e1dd31a18e8b",
+    "format" : "model",
+    "displayName" : "Wolken.usdz"
+  },
+  {
+    "libraryIdentifier" : "8dfcd58d9e794999e7d0bb646c6d3b8a",
+    "format" : "model",
+    "displayName" : "Bäume.usdz"
+  },
+  {
+    "libraryIdentifier" : "74449e40e125971ea5f0f83376589c52",
+    "format" : "model",
+    "displayName" : "Feuerstelle.usdz"
+  },
+  {
+    "libraryIdentifier" : "d62c3dc694e313bb181e7513315880d6",
+    "format" : "model",
+    "displayName" : "Hütte.usdz"
+  },
+  {
+    "libraryIdentifier" : "bb594b68f51d0a08191805231e65d373",
+    "format" : "model",
+    "displayName" : "Weihnachtsbaum.usdz"
+  },
+  {
+    "libraryIdentifier" : "5b5f67a5fbad562f3090e801a09bf5d9",
+    "format" : "model",
+    "displayName" : "Baum.usdz"
+  },
+  {
+    "libraryIdentifier" : "fac67d0f0e0e4f396771b5f7e9ebbfb0",
+    "format" : "audio",
+    "displayName" : "328652__shaunlolz__christmas-tree-music-box.wav"
+  },
+  {
+    "libraryIdentifier" : "929c4c0b9c93626622d2489489fb0623",
+    "format" : "audio",
+    "displayName" : "328652__shaunlolz__christmas-tree-music-box_Loop.wav"
+  }
+]
