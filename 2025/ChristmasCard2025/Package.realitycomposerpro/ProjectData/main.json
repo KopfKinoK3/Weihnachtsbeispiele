@@ -1,0 +1,11 @@
+{
+  "pathsToIds" : {
+    "\/ChristmasCard2025\/Sources\/ChristmasCard2025\/ChristmasCard2025.rkassets\/Scene.usda" : "DE34B20A-80BF-4AF0-8EC2-EEF2C8F86F53",
+    "ChristmasCard2025\/Sources\/ChristmasCard2025\/ChristmasCard2025.rkassets\/Scene.usdc" : "5E798545-F67F-44E7-AF4B-FA13E35DF813"
+  },
+  "projectID" : 956614342042916185,
+  "uuidToIntID" : {
+    "5E798545-F67F-44E7-AF4B-FA13E35DF813" : 8823322491054227769,
+    "DE34B20A-80BF-4AF0-8EC2-EEF2C8F86F53" : 1126486248312141754
+  }
+}

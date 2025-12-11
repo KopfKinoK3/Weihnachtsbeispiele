@@ -1,0 +1,105 @@
+{
+  "advancedEditorSelectedIdentifier" : "BehaviorsPluginID",
+  "openSceneRelativePaths" : [
+    "Scene.usdc"
+  ],
+  "recentIdentifiers" : {
+
+  },
+  "sceneCameraHistory" : {
+    "5E798545-F67F-44E7-AF4B-FA13E35DF813" : [
+      {
+        "date" : 787139286.938573,
+        "title" : "Untitled",
+        "transform" : [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0.7071069,
+          -0.70710677,
+          0,
+          0,
+          0.70710677,
+          0.7071069,
+          0,
+          0,
+          0.5604265,
+          0.5604267,
+          1
+        ]
+      },
+      {
+        "date" : 787139259.772466,
+        "title" : "Untitled",
+        "transform" : [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0.7071069,
+          -0.70710677,
+          0,
+          0,
+          0.70710677,
+          0.7071069,
+          0,
+          0,
+          0.3345928,
+          0.3345929,
+          1
+        ]
+      },
+      {
+        "date" : 787139257.671746,
+        "title" : "Untitled",
+        "transform" : [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0.7071069,
+          -0.70710677,
+          0,
+          0,
+          0.70710677,
+          0.7071069,
+          0,
+          0,
+          0.43523684,
+          0.435237,
+          1
+        ]
+      },
+      {
+        "date" : 787139244.867346,
+        "title" : "Untitled",
+        "transform" : [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0.7071069,
+          -0.70710677,
+          0,
+          0,
+          0.70710677,
+          0.7071069,
+          0,
+          0,
+          0.4918976,
+          0.4918978,
+          1
+        ]
+      }
+    ]
+  },
+  "sceneViewportBackgroundColors" : {
+
+  },
+  "selectedSceneRelativePath" : "Scene.usdc"
+}
